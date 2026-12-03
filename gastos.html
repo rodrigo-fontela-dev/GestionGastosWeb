@@ -12,7 +12,11 @@
       <h1>Gestión de Gastos</h1>
       <div class="usuario-barra">
         <span id="usuarioActivo" class="usuario-badge"></span>
-        <button type="button" class="btn-secundario btn-sm" onclick="cerrarSesion()">
+        <button
+          type="button"
+          class="btn-secundario btn-sm"
+          onclick="cerrarSesion()"
+        >
           Cerrar Sesión
         </button>
       </div>
@@ -342,9 +346,6 @@
         </div>
 
         <div id="seccionCategoriasInactivas" class="oculto">
-          <p class="nota-inactivas">
-            Estas categorías fueron eliminadas lógicamente. Sus gastos previos se mantienen en el historial y puedes reactivarlas cuando lo necesites.
-          </p>
           <div class="tabla-wrapper">
             <table>
               <thead>
